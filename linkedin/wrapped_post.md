@@ -3,12 +3,20 @@
 Prepared 2026-12-02, the day Wrapped came out. Every number is checked against the Wrapped screens and
 this repository's data. Reproduce the comparison with `python scripts/wrapped_compare.py`.
 
-## The post (about 210 words)
+## The post (about 220 words)
+
+The hook compares a one-person project with Spotify, which is worth billions (not millions). Keep the
+"we got the same answers" framing and stay away from "my analysis matches a billion dollar company's".
+The first is a fact you can show. The second claims more than one comparison proves, and the misses
+listed near the end of the post are part of why people will believe the rest.
+
+If you posted the dashboard last month, change "Last month I built my own version" to
+"Last month I posted a dashboard I built", and add the old post's link to the first comment.
 
 ```
-Spotify Wrapped came out today. Last month I built my own version from my raw listening data, so I checked my work against theirs.
+Spotify has a whole data team behind Wrapped. I had Python, pandas and my own listening history. We got the same answers.
 
-It held up.
+Wrapped came out today. Last month I built my own version from my raw listening data, so I checked my work against theirs.
 
 • Top song: Crakkin (The Øne) by Tezzus. Wrapped says 185 streams. My pipeline says 185.
 • Top 5 artists: the same five, in the same order (LUCKI, Destroy Lonely, Ken Carson, Pz', Glokk40Spaz).
