@@ -3,31 +3,27 @@
 Prepared 2026-12-02, the day Wrapped came out. Every number is checked against the Wrapped screens and
 this repository's data. Reproduce the comparison with `python scripts/wrapped_compare.py`.
 
-## The post (about 220 words)
+## The post (about 90 words)
 
 The hook compares a one-person project with Spotify, which is worth billions (not millions). Keep the
 "we got the same answers" framing and stay away from "my analysis matches a billion dollar company's".
 The first is a fact you can show. The second claims more than one comparison proves, and the misses
 listed near the end of the post are part of why people will believe the rest.
 
-If you posted the dashboard last month, change "Last month I built my own version" to
-"Last month I posted a dashboard I built", and add the old post's link to the first comment.
+If you posted the dashboard last month, add the old post's link to the first comment.
 
 ```
 Spotify has a whole data team behind Wrapped. I had Python, pandas and my own listening history. We got the same answers.
 
-Wrapped came out today. Last month I built my own version from my raw listening data, so I checked my work against theirs.
+• Top song: 185 plays in Wrapped, 185 in mine
+• Top 5 artists: same five, same order
+• Minutes listened: within 1%
 
-• Top song: Crakkin (The Øne) by Tezzus. Wrapped says 185 streams. My pipeline says 185.
-• Top 5 artists: the same five, in the same order (LUCKI, Destroy Lonely, Ken Carson, Pz', Glokk40Spaz).
-• The date I first played each of those artists in 2026: 5 for 5, down to the day.
-• Minutes listened since Jan 1: Wrapped says 106,189. My data says 106,916. That's within 1%.
+The key was using Spotify's own rule: a play only counts after 30 seconds. Count every play and the rankings come out wrong.
 
-The part I'm proudest of is the 30 second rule. Spotify only counts a stream after 30 seconds, so I flagged anything shorter as a skip. If I had counted every play, my rankings would be wrong. Run + Ran shows 152 plays, but only 105 last 30 seconds. Wrapped says 107.
+Not perfect: one song is off by 21 plays, and Wrapped covers 9 days my export doesn't.
 
-It wasn't perfect. One song is off by 21 plays, my minutes for LUCKI come in about 11% under Wrapped's, and Wrapped covers 9 days my export doesn't. Wrapped also showed things my data can't, like genres and albums.
-
-Full dashboard and code in the comments.
+Dashboard and code in the comments.
 
 #DataAnalytics #Python #SpotifyWrapped
 ```
